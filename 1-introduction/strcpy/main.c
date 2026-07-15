@@ -14,17 +14,17 @@ char *strcpy_idiom(char dst[], const char src[]) {
   char *s = dst;
 
   while ((*dst++ = *src++))
-        printf("Hello\n");
+    printf("Hello\n");
   return s;
 }
 
 int main() {
 
-    char *str1 = "World!\n";
-    char str2[128];
+  char *str1 = "World!\n";
+  char str2[128];
 
-    strcpy_idiom(str2, str1);
-    printf("%s", str2);
+  strcpy_idiom(str2, str1);
+  printf("%s", str2);
 
-    return EXIT_SUCCESS;
+  return EXIT_SUCCESS;
 }
